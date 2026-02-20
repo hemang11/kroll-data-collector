@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+*.log
+
+# Data outputs
+# data/
+
+# Runtime artifacts
+# resources/download_progress.json
+# resources/checkpoint.json
+

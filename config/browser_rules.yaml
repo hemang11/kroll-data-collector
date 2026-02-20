@@ -1,0 +1,18 @@
+browser_reset_on_statuses: [403, 503]
+browser_reset_on_waf_header: "x-amzn-waf-action"
+browser_reset_on_body_keywords: []
+browser_reset_after_consecutive: 9999
+browser_reset_pause_min: 0.0
+browser_reset_pause_max: 0.0
+browser_max_resets_in_window: 0
+browser_reset_window_seconds: 0
+browser_proactive_reset_every: 0
+browser_download_max_attempts: 1
+browser_download_retry_min: 2.0
+browser_download_retry_max: 6.0
+browser_cooldown_after_failures: 5
+browser_cooldown_min: 30.0
+browser_cooldown_max: 60.0
+browser_waf_reset_after_consecutive: 4
+browser_waf_cooldown_min: 30.0
+browser_waf_cooldown_max: 60.0

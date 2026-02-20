@@ -1,0 +1,52 @@
+case:
+  company_name: ftx
+  case_info_url: https://restructuring.ra.kroll.com/FTX/Home-Index
+
+api:
+  api_url: https://restructuring.ra.kroll.com/FTX/Home-LoadDocketData
+  api_payload_file: resources/payloads/payload.json
+  referer: https://restructuring.ra.kroll.com/FTX/Home-DocketInfo
+  fetch_all: true
+
+download:
+  download_referer: https://restructuring.ra.kroll.com/FTX/
+  metadata_only: false
+  download_from_metadata: true
+  download_with_browser: true
+  browser_type: chromium
+  browser_headless: false
+  browser_timeout: 60000
+  browser_rules_file: config/browser_rules.yaml
+  # Optional file with docket folder names to download 
+  target_dockets_file: resources/target_dockets.txt
+
+proxy:
+  proxy: http://127.0.0.1:6969 # powered by inhouse Gengar
+  proxy_cert_path: ""
+  toggle_proxy_fail_threshold: 15
+  max_proxy_toggles: 20
+
+runtime:
+  rotate_user_agent: true
+  timeout: 30
+  max_retries: 1
+  max_workers: 10
+  limit: -1
+  sleep_min: 0
+  sleep_max: 0
+  download_jitter_min: 0.5
+  download_jitter_max: 1.0
+  long_pause_every: 700
+  long_pause_min: 20.0
+  long_pause_max: 60.0
+  session_reset_min: 5
+  session_reset_max: 10
+  metadata_flush_size: 100
+
+paths:
+  base_dir: ./data
+  log_file: ""
+  recap_map: null
+
+checkpoint:
+  checkpoint_file: resources/checkpoint.json
