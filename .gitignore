@@ -7,9 +7,9 @@ __pycache__/
 *.log
 
 # Data outputs
-# data/
+data/
 
 # Runtime artifacts
-# resources/download_progress.json
-# resources/checkpoint.json
+resources/download_progress.json
+resources/checkpoint.json
 
